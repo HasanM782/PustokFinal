@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("pustokfinal")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3ae021f5ba9680c1d0c4edf29b4ad59be99b81de")]
 [assembly: System.Reflection.AssemblyProductAttribute("pustokfinal")]
 [assembly: System.Reflection.AssemblyTitleAttribute("pustokfinal")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

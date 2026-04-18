@@ -1,7 +1,119 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\hesen_ohihheu\\source\\repos\\pustokfinal\\",
-  "Documents": [],
+  "WorkspaceRootPath": "C:\\Users\\hasanvm\\source\\repos\\PustokFinal\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DA4C8F29-6AAF-36E3-69E2-C439FB106D1C}|pustokfinal\\pustokfinal.csproj|c:\\users\\hasanvm\\source\\repos\\pustokfinal\\pustokfinal\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA4C8F29-6AAF-36E3-69E2-C439FB106D1C}|pustokfinal\\pustokfinal.csproj|solutionrelative:pustokfinal\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA4C8F29-6AAF-36E3-69E2-C439FB106D1C}|pustokfinal\\pustokfinal.csproj|c:\\users\\hasanvm\\source\\repos\\pustokfinal\\pustokfinal\\areas\\manage\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DA4C8F29-6AAF-36E3-69E2-C439FB106D1C}|pustokfinal\\pustokfinal.csproj|solutionrelative:pustokfinal\\areas\\manage\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA4C8F29-6AAF-36E3-69E2-C439FB106D1C}|pustokfinal\\pustokfinal.csproj|c:\\users\\hasanvm\\source\\repos\\pustokfinal\\pustokfinal\\areas\\manage\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA4C8F29-6AAF-36E3-69E2-C439FB106D1C}|pustokfinal\\pustokfinal.csproj|solutionrelative:pustokfinal\\areas\\manage\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA4C8F29-6AAF-36E3-69E2-C439FB106D1C}|pustokfinal\\pustokfinal.csproj|c:\\users\\hasanvm\\source\\repos\\pustokfinal\\pustokfinal\\areas\\manage\\viewmodels\\adminloginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA4C8F29-6AAF-36E3-69E2-C439FB106D1C}|pustokfinal\\pustokfinal.csproj|solutionrelative:pustokfinal\\areas\\manage\\viewmodels\\adminloginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA4C8F29-6AAF-36E3-69E2-C439FB106D1C}|pustokfinal\\pustokfinal.csproj|c:\\users\\hasanvm\\source\\repos\\pustokfinal\\pustokfinal\\areas\\manage\\views\\book\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DA4C8F29-6AAF-36E3-69E2-C439FB106D1C}|pustokfinal\\pustokfinal.csproj|solutionrelative:pustokfinal\\areas\\manage\\views\\book\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA4C8F29-6AAF-36E3-69E2-C439FB106D1C}|pustokfinal\\pustokfinal.csproj|c:\\users\\hasanvm\\source\\repos\\pustokfinal\\pustokfinal\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DA4C8F29-6AAF-36E3-69E2-C439FB106D1C}|pustokfinal\\pustokfinal.csproj|solutionrelative:pustokfinal\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA4C8F29-6AAF-36E3-69E2-C439FB106D1C}|pustokfinal\\pustokfinal.csproj|c:\\users\\hasanvm\\source\\repos\\pustokfinal\\pustokfinal\\services\\layoutservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA4C8F29-6AAF-36E3-69E2-C439FB106D1C}|pustokfinal\\pustokfinal.csproj|solutionrelative:pustokfinal\\services\\layoutservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA4C8F29-6AAF-36E3-69E2-C439FB106D1C}|pustokfinal\\pustokfinal.csproj|c:\\users\\hasanvm\\source\\repos\\pustokfinal\\pustokfinal\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA4C8F29-6AAF-36E3-69E2-C439FB106D1C}|pustokfinal\\pustokfinal.csproj|solutionrelative:pustokfinal\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA4C8F29-6AAF-36E3-69E2-C439FB106D1C}|pustokfinal\\pustokfinal.csproj|c:\\users\\hasanvm\\source\\repos\\pustokfinal\\pustokfinal\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA4C8F29-6AAF-36E3-69E2-C439FB106D1C}|pustokfinal\\pustokfinal.csproj|solutionrelative:pustokfinal\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA4C8F29-6AAF-36E3-69E2-C439FB106D1C}|pustokfinal\\pustokfinal.csproj|c:\\users\\hasanvm\\source\\repos\\pustokfinal\\pustokfinal\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA4C8F29-6AAF-36E3-69E2-C439FB106D1C}|pustokfinal\\pustokfinal.csproj|solutionrelative:pustokfinal\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA4C8F29-6AAF-36E3-69E2-C439FB106D1C}|pustokfinal\\pustokfinal.csproj|c:\\users\\hasanvm\\source\\repos\\pustokfinal\\pustokfinal\\pustokfinal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{DA4C8F29-6AAF-36E3-69E2-C439FB106D1C}|pustokfinal\\pustokfinal.csproj|solutionrelative:pustokfinal\\pustokfinal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA4C8F29-6AAF-36E3-69E2-C439FB106D1C}|pustokfinal\\pustokfinal.csproj|c:\\users\\hasanvm\\source\\repos\\pustokfinal\\pustokfinal\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DA4C8F29-6AAF-36E3-69E2-C439FB106D1C}|pustokfinal\\pustokfinal.csproj|solutionrelative:pustokfinal\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA4C8F29-6AAF-36E3-69E2-C439FB106D1C}|pustokfinal\\pustokfinal.csproj|c:\\users\\hasanvm\\source\\repos\\pustokfinal\\pustokfinal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA4C8F29-6AAF-36E3-69E2-C439FB106D1C}|pustokfinal\\pustokfinal.csproj|solutionrelative:pustokfinal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA4C8F29-6AAF-36E3-69E2-C439FB106D1C}|pustokfinal\\pustokfinal.csproj|c:\\users\\hasanvm\\source\\repos\\pustokfinal\\pustokfinal\\views\\shared\\_bookspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DA4C8F29-6AAF-36E3-69E2-C439FB106D1C}|pustokfinal\\pustokfinal.csproj|solutionrelative:pustokfinal\\views\\shared\\_bookspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA4C8F29-6AAF-36E3-69E2-C439FB106D1C}|pustokfinal\\pustokfinal.csproj|c:\\users\\hasanvm\\source\\repos\\pustokfinal\\pustokfinal\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DA4C8F29-6AAF-36E3-69E2-C439FB106D1C}|pustokfinal\\pustokfinal.csproj|solutionrelative:pustokfinal\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA4C8F29-6AAF-36E3-69E2-C439FB106D1C}|pustokfinal\\pustokfinal.csproj|c:\\users\\hasanvm\\source\\repos\\pustokfinal\\pustokfinal\\views\\shared\\_userprofilepartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DA4C8F29-6AAF-36E3-69E2-C439FB106D1C}|pustokfinal\\pustokfinal.csproj|solutionrelative:pustokfinal\\views\\shared\\_userprofilepartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA4C8F29-6AAF-36E3-69E2-C439FB106D1C}|pustokfinal\\pustokfinal.csproj|c:\\users\\hasanvm\\source\\repos\\pustokfinal\\pustokfinal\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DA4C8F29-6AAF-36E3-69E2-C439FB106D1C}|pustokfinal\\pustokfinal.csproj|solutionrelative:pustokfinal\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA4C8F29-6AAF-36E3-69E2-C439FB106D1C}|pustokfinal\\pustokfinal.csproj|c:\\users\\hasanvm\\source\\repos\\pustokfinal\\pustokfinal\\views\\shared\\_bookmodal.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DA4C8F29-6AAF-36E3-69E2-C439FB106D1C}|pustokfinal\\pustokfinal.csproj|solutionrelative:pustokfinal\\views\\shared\\_bookmodal.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA4C8F29-6AAF-36E3-69E2-C439FB106D1C}|pustokfinal\\pustokfinal.csproj|c:\\users\\hasanvm\\source\\repos\\pustokfinal\\pustokfinal\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DA4C8F29-6AAF-36E3-69E2-C439FB106D1C}|pustokfinal\\pustokfinal.csproj|solutionrelative:pustokfinal\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA4C8F29-6AAF-36E3-69E2-C439FB106D1C}|pustokfinal\\pustokfinal.csproj|c:\\users\\hasanvm\\source\\repos\\pustokfinal\\pustokfinal\\views\\account\\userprofile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DA4C8F29-6AAF-36E3-69E2-C439FB106D1C}|pustokfinal\\pustokfinal.csproj|solutionrelative:pustokfinal\\views\\account\\userprofile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA4C8F29-6AAF-36E3-69E2-C439FB106D1C}|pustokfinal\\pustokfinal.csproj|c:\\users\\hasanvm\\source\\repos\\pustokfinal\\pustokfinal\\views\\book\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DA4C8F29-6AAF-36E3-69E2-C439FB106D1C}|pustokfinal\\pustokfinal.csproj|solutionrelative:pustokfinal\\views\\book\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA4C8F29-6AAF-36E3-69E2-C439FB106D1C}|pustokfinal\\pustokfinal.csproj|c:\\users\\hasanvm\\source\\repos\\pustokfinal\\pustokfinal\\data\\pustokappdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA4C8F29-6AAF-36E3-69E2-C439FB106D1C}|pustokfinal\\pustokfinal.csproj|solutionrelative:pustokfinal\\data\\pustokappdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\hesen_ohihheu\\source\\repos\\webapppustok\\WebAppPustok\\Data\\PustokAppDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA4C8F29-6AAF-36E3-69E2-C439FB106D1C}|pustokfinal\\pustokfinal.csproj|c:\\users\\hasanvm\\source\\repos\\pustokfinal\\pustokfinal\\wwwroot\\admin\\vendor\\bootstrap\\js\\bootstrap.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{DA4C8F29-6AAF-36E3-69E2-C439FB106D1C}|pustokfinal\\pustokfinal.csproj|solutionrelative:pustokfinal\\wwwroot\\admin\\vendor\\bootstrap\\js\\bootstrap.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA4C8F29-6AAF-36E3-69E2-C439FB106D1C}|pustokfinal\\pustokfinal.csproj|c:\\users\\hasanvm\\source\\repos\\pustokfinal\\pustokfinal\\wwwroot\\admin\\img\\undraw_rocket.svg||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{DA4C8F29-6AAF-36E3-69E2-C439FB106D1C}|pustokfinal\\pustokfinal.csproj|solutionrelative:pustokfinal\\wwwroot\\admin\\img\\undraw_rocket.svg||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA4C8F29-6AAF-36E3-69E2-C439FB106D1C}|pustokfinal\\pustokfinal.csproj|c:\\users\\hasanvm\\source\\repos\\pustokfinal\\pustokfinal\\wwwroot\\admin\\img\\undraw_profile_2.svg||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{DA4C8F29-6AAF-36E3-69E2-C439FB106D1C}|pustokfinal\\pustokfinal.csproj|solutionrelative:pustokfinal\\wwwroot\\admin\\img\\undraw_profile_2.svg||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA4C8F29-6AAF-36E3-69E2-C439FB106D1C}|pustokfinal\\pustokfinal.csproj|c:\\users\\hasanvm\\source\\repos\\pustokfinal\\pustokfinal\\wwwroot\\admin\\img\\undraw_profile.svg||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{DA4C8F29-6AAF-36E3-69E2-C439FB106D1C}|pustokfinal\\pustokfinal.csproj|solutionrelative:pustokfinal\\wwwroot\\admin\\img\\undraw_profile.svg||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA4C8F29-6AAF-36E3-69E2-C439FB106D1C}|pustokfinal\\pustokfinal.csproj|c:\\users\\hasanvm\\source\\repos\\pustokfinal\\pustokfinal\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DA4C8F29-6AAF-36E3-69E2-C439FB106D1C}|pustokfinal\\pustokfinal.csproj|solutionrelative:pustokfinal\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -9,12 +121,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 229,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 10,
           "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
@@ -25,11 +133,377 @@
             },
             {
               "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
               "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
             },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\hasanvm\\source\\repos\\PustokFinal\\pustokfinal\\Areas\\Manage\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "pustokfinal\\Areas\\Manage\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\hasanvm\\source\\repos\\PustokFinal\\pustokfinal\\Areas\\Manage\\Views\\Account\\Login.cshtml*",
+              "RelativeToolTip": "pustokfinal\\Areas\\Manage\\Views\\Account\\Login.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-18T08:12:49.263Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AdminLoginVm.cs",
+              "DocumentMoniker": "C:\\Users\\hasanvm\\source\\repos\\PustokFinal\\pustokfinal\\Areas\\Manage\\ViewModels\\AdminLoginVm.cs",
+              "RelativeDocumentMoniker": "pustokfinal\\Areas\\Manage\\ViewModels\\AdminLoginVm.cs",
+              "ToolTip": "C:\\Users\\hasanvm\\source\\repos\\PustokFinal\\pustokfinal\\Areas\\Manage\\ViewModels\\AdminLoginVm.cs",
+              "RelativeToolTip": "pustokfinal\\Areas\\Manage\\ViewModels\\AdminLoginVm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T08:07:41.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\hasanvm\\source\\repos\\PustokFinal\\pustokfinal\\Areas\\Manage\\Views\\Book\\Index.cshtml",
+              "RelativeDocumentMoniker": "pustokfinal\\Areas\\Manage\\Views\\Book\\Index.cshtml",
+              "ToolTip": "C:\\Users\\hasanvm\\source\\repos\\PustokFinal\\pustokfinal\\Areas\\Manage\\Views\\Book\\Index.cshtml",
+              "RelativeToolTip": "pustokfinal\\Areas\\Manage\\Views\\Book\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-18T07:40:37.5Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\hasanvm\\source\\repos\\PustokFinal\\pustokfinal\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "pustokfinal\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\hasanvm\\source\\repos\\PustokFinal\\pustokfinal\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "pustokfinal\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAFwEAAAAAAAAAAAAAGwEAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-18T07:21:45.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\hasanvm\\source\\repos\\PustokFinal\\pustokfinal\\Areas\\Manage\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "pustokfinal\\Areas\\Manage\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\hasanvm\\source\\repos\\PustokFinal\\pustokfinal\\Areas\\Manage\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "pustokfinal\\Areas\\Manage\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAiwEQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T07:20:40.738Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\hasanvm\\source\\repos\\PustokFinal\\pustokfinal\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "pustokfinal\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\hasanvm\\source\\repos\\PustokFinal\\pustokfinal\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "pustokfinal\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAUwB8AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T06:24:54.394Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\hasanvm\\source\\repos\\PustokFinal\\pustokfinal\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "pustokfinal\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\hasanvm\\source\\repos\\PustokFinal\\pustokfinal\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "pustokfinal\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-18T06:26:15.973Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\hasanvm\\source\\repos\\PustokFinal\\pustokfinal\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "pustokfinal\\Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\hasanvm\\source\\repos\\PustokFinal\\pustokfinal\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "pustokfinal\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-18T06:25:44.657Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "C:\\Users\\hasanvm\\source\\repos\\PustokFinal\\pustokfinal\\Services\\EmailService.cs",
+              "RelativeDocumentMoniker": "pustokfinal\\Services\\EmailService.cs",
+              "ToolTip": "C:\\Users\\hasanvm\\source\\repos\\PustokFinal\\pustokfinal\\Services\\EmailService.cs",
+              "RelativeToolTip": "pustokfinal\\Services\\EmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T17:57:02.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\hasanvm\\source\\repos\\PustokFinal\\pustokfinal\\Program.cs",
+              "RelativeDocumentMoniker": "pustokfinal\\Program.cs",
+              "ToolTip": "C:\\Users\\hasanvm\\source\\repos\\PustokFinal\\pustokfinal\\Program.cs",
+              "RelativeToolTip": "pustokfinal\\Program.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAgwE0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T18:00:44.166Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\hasanvm\\source\\repos\\PustokFinal\\pustokfinal\\appsettings.json",
+              "RelativeDocumentMoniker": "pustokfinal\\appsettings.json",
+              "ToolTip": "C:\\Users\\hasanvm\\source\\repos\\PustokFinal\\pustokfinal\\appsettings.json",
+              "RelativeToolTip": "pustokfinal\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-16T17:59:58.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BookController.cs",
+              "DocumentMoniker": "C:\\Users\\hasanvm\\source\\repos\\PustokFinal\\pustokfinal\\Controllers\\BookController.cs",
+              "RelativeDocumentMoniker": "pustokfinal\\Controllers\\BookController.cs",
+              "ToolTip": "C:\\Users\\hasanvm\\source\\repos\\PustokFinal\\pustokfinal\\Controllers\\BookController.cs",
+              "RelativeToolTip": "pustokfinal\\Controllers\\BookController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T06:22:25.322Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\hasanvm\\source\\repos\\PustokFinal\\pustokfinal\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "pustokfinal\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\hasanvm\\source\\repos\\PustokFinal\\pustokfinal\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "pustokfinal\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T06:22:26.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "_BookModal.cshtml",
+              "DocumentMoniker": "C:\\Users\\hasanvm\\source\\repos\\PustokFinal\\pustokfinal\\Views\\Shared\\_BookModal.cshtml",
+              "RelativeDocumentMoniker": "pustokfinal\\Views\\Shared\\_BookModal.cshtml",
+              "ToolTip": "C:\\Users\\hasanvm\\source\\repos\\PustokFinal\\pustokfinal\\Views\\Shared\\_BookModal.cshtml",
+              "RelativeToolTip": "pustokfinal\\Views\\Shared\\_BookModal.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-18T06:26:22.766Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LayoutService.cs",
+              "DocumentMoniker": "C:\\Users\\hasanvm\\source\\repos\\PustokFinal\\pustokfinal\\Services\\LayoutService.cs",
+              "RelativeDocumentMoniker": "pustokfinal\\Services\\LayoutService.cs",
+              "ToolTip": "C:\\Users\\hasanvm\\source\\repos\\PustokFinal\\pustokfinal\\Services\\LayoutService.cs",
+              "RelativeToolTip": "pustokfinal\\Services\\LayoutService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T17:57:35.832Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "pustokfinal",
+              "DocumentMoniker": "C:\\Users\\hasanvm\\source\\repos\\PustokFinal\\pustokfinal\\pustokfinal.csproj",
+              "RelativeDocumentMoniker": "pustokfinal\\pustokfinal.csproj",
+              "ToolTip": "C:\\Users\\hasanvm\\source\\repos\\PustokFinal\\pustokfinal\\pustokfinal.csproj",
+              "RelativeToolTip": "pustokfinal\\pustokfinal.csproj",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-18T06:45:56.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\hasanvm\\source\\repos\\PustokFinal\\pustokfinal\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "pustokfinal\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\hasanvm\\source\\repos\\PustokFinal\\pustokfinal\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "pustokfinal\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-18T06:26:27.843Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "_UserProfilePartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\hasanvm\\source\\repos\\PustokFinal\\pustokfinal\\Views\\Shared\\_UserProfilePartial.cshtml",
+              "RelativeDocumentMoniker": "pustokfinal\\Views\\Shared\\_UserProfilePartial.cshtml",
+              "ToolTip": "C:\\Users\\hasanvm\\source\\repos\\PustokFinal\\pustokfinal\\Views\\Shared\\_UserProfilePartial.cshtml",
+              "RelativeToolTip": "pustokfinal\\Views\\Shared\\_UserProfilePartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-18T06:26:38.32Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "_BooksPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\hasanvm\\source\\repos\\PustokFinal\\pustokfinal\\Views\\Shared\\_BooksPartial.cshtml",
+              "RelativeDocumentMoniker": "pustokfinal\\Views\\Shared\\_BooksPartial.cshtml",
+              "ToolTip": "C:\\Users\\hasanvm\\source\\repos\\PustokFinal\\pustokfinal\\Views\\Shared\\_BooksPartial.cshtml",
+              "RelativeToolTip": "pustokfinal\\Views\\Shared\\_BooksPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-18T06:26:55.951Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UserProfile.cshtml",
+              "DocumentMoniker": "C:\\Users\\hasanvm\\source\\repos\\PustokFinal\\pustokfinal\\Views\\Account\\UserProfile.cshtml",
+              "RelativeDocumentMoniker": "pustokfinal\\Views\\Account\\UserProfile.cshtml",
+              "ToolTip": "C:\\Users\\hasanvm\\source\\repos\\PustokFinal\\pustokfinal\\Views\\Account\\UserProfile.cshtml",
+              "RelativeToolTip": "pustokfinal\\Views\\Account\\UserProfile.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-18T06:26:08.551Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Detail.cshtml",
+              "DocumentMoniker": "C:\\Users\\hasanvm\\source\\repos\\PustokFinal\\pustokfinal\\Views\\Book\\Detail.cshtml",
+              "RelativeDocumentMoniker": "pustokfinal\\Views\\Book\\Detail.cshtml",
+              "ToolTip": "C:\\Users\\hasanvm\\source\\repos\\PustokFinal\\pustokfinal\\Views\\Book\\Detail.cshtml",
+              "RelativeToolTip": "pustokfinal\\Views\\Book\\Detail.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-18T06:25:46.559Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "PustokAppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\hasanvm\\source\\repos\\PustokFinal\\pustokfinal\\Data\\PustokAppDbContext.cs",
+              "RelativeDocumentMoniker": "pustokfinal\\Data\\PustokAppDbContext.cs",
+              "ToolTip": "C:\\Users\\hasanvm\\source\\repos\\PustokFinal\\pustokfinal\\Data\\PustokAppDbContext.cs",
+              "RelativeToolTip": "pustokfinal\\Data\\PustokAppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T06:22:43.58Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "PustokAppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\hesen_ohihheu\\source\\repos\\webapppustok\\WebAppPustok\\Data\\PustokAppDbContext.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\hesen_ohihheu\\source\\repos\\webapppustok\\WebAppPustok\\Data\\PustokAppDbContext.cs",
+              "ToolTip": "C:\\Users\\hesen_ohihheu\\source\\repos\\webapppustok\\WebAppPustok\\Data\\PustokAppDbContext.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\hesen_ohihheu\\source\\repos\\webapppustok\\WebAppPustok\\Data\\PustokAppDbContext.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T17:54:27.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "bootstrap.js",
+              "DocumentMoniker": "C:\\Users\\hasanvm\\source\\repos\\PustokFinal\\pustokfinal\\wwwroot\\admin\\vendor\\bootstrap\\js\\bootstrap.js",
+              "RelativeDocumentMoniker": "pustokfinal\\wwwroot\\admin\\vendor\\bootstrap\\js\\bootstrap.js",
+              "ToolTip": "C:\\Users\\hasanvm\\source\\repos\\PustokFinal\\pustokfinal\\wwwroot\\admin\\vendor\\bootstrap\\js\\bootstrap.js",
+              "RelativeToolTip": "pustokfinal\\wwwroot\\admin\\vendor\\bootstrap\\js\\bootstrap.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-04-16T17:48:48.332Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "undraw_rocket.svg",
+              "DocumentMoniker": "C:\\Users\\hasanvm\\source\\repos\\PustokFinal\\pustokfinal\\wwwroot\\admin\\img\\undraw_rocket.svg",
+              "RelativeDocumentMoniker": "pustokfinal\\wwwroot\\admin\\img\\undraw_rocket.svg",
+              "ToolTip": "C:\\Users\\hasanvm\\source\\repos\\PustokFinal\\pustokfinal\\wwwroot\\admin\\img\\undraw_rocket.svg",
+              "RelativeToolTip": "pustokfinal\\wwwroot\\admin\\img\\undraw_rocket.svg",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAKTSURBVDhPjVNLSFRRGP7unTsz9w75uOaMZlMNpo1aFFJRodRGN7UwatMiKgga3JgVRBSNSA8RooUFLRycCCpc9ITIFi0EW\u002BhCW/gONYUcxplsQL13nKv3dM6ZGV\u002BE9N37c\u002B455/\u002B\u002B/7s/5whYA7/fP5L63BSCIDxvbGxsAiEktZQEE6Brm6K1tXWS5TU0NNQyjsiZKQgCBgBChQ2Q\u002BfswpytgDLmg9zihD9XBNJfhcrlstPoeqlVPRS6uCBDy1broLnN29PkxPeaFFmpC79gOdEu9sB8KQRt\u002Bz/NUVbUGAoGpJIfc5j2gZIuv3fam/sCNGrdjGLGwE23hR\u002BiMeBCKAbXlOTgfr0VW9QfqD4iEZ5BIJNAWDI5yB75X0tXqwrc1JZk90MKVUEq/4UplFc4W5UKwiHjaO4tx90NWiYfT5cQuj4dRITLrZfn9104XtOD3\u002BE4z7/BrqIoKZ4YM37E8XNifA4vdiuCIApPzWY9Wmy9h6UfOpd13t89FstEceyF2PJlAfNHkm6y6xSbxcTASpyuMyFT4NoeI6PV6mzEvvIy0oO\u002BXPVGULaMs186jVLVil0zzF\u002BI4ki\u002BnqjP\u002BGgemrp0Z\u002BHn8T0d0nyrOTky\u002B8x0tNoxE0iZrcSqXz5lAcroCcXkeBcGpyzcnowRTDk9xoDuEmbkE5vRlfB6cRcWzIXibv\u002BNTf5ST0y7SEBa6MGIaOFje2VUnZSgPTFECMZM9YCeLde6cdwvuVLlXrVMFWXGAHqRRaUlDezyEic6tlbFBbW/oS8nHbf0RDZIooDDLipPeTJwozIJJH4EIoG/y1/6Fe/5bj6lFousa0WjoWjoWiLYhGNidWHcXDNhOsVGWFSg0ZCUdDigbIo11Zv73Oq8C\u002BAsr5V2IWWNA0gAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-04-16T17:48:20.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "undraw_profile_2.svg",
+              "DocumentMoniker": "C:\\Users\\hasanvm\\source\\repos\\PustokFinal\\pustokfinal\\wwwroot\\admin\\img\\undraw_profile_2.svg",
+              "RelativeDocumentMoniker": "pustokfinal\\wwwroot\\admin\\img\\undraw_profile_2.svg",
+              "ToolTip": "C:\\Users\\hasanvm\\source\\repos\\PustokFinal\\pustokfinal\\wwwroot\\admin\\img\\undraw_profile_2.svg",
+              "RelativeToolTip": "pustokfinal\\wwwroot\\admin\\img\\undraw_profile_2.svg",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAPAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAKTSURBVDhPjVNLSFRRGP7unTsz9w75uOaMZlMNpo1aFFJRodRGN7UwatMiKgga3JgVRBSNSA8RooUFLRycCCpc9ITIFi0EW\u002BhCW/gONYUcxplsQL13nKv3dM6ZGV\u002BE9N37c\u002B455/\u002B\u002B/7s/5whYA7/fP5L63BSCIDxvbGxsAiEktZQEE6Brm6K1tXWS5TU0NNQyjsiZKQgCBgBChQ2Q\u002BfswpytgDLmg9zihD9XBNJfhcrlstPoeqlVPRS6uCBDy1broLnN29PkxPeaFFmpC79gOdEu9sB8KQRt\u002Bz/NUVbUGAoGpJIfc5j2gZIuv3fam/sCNGrdjGLGwE23hR\u002BiMeBCKAbXlOTgfr0VW9QfqD4iEZ5BIJNAWDI5yB75X0tXqwrc1JZk90MKVUEq/4UplFc4W5UKwiHjaO4tx90NWiYfT5cQuj4dRITLrZfn9104XtOD3\u002BE4z7/BrqIoKZ4YM37E8XNifA4vdiuCIApPzWY9Wmy9h6UfOpd13t89FstEceyF2PJlAfNHkm6y6xSbxcTASpyuMyFT4NoeI6PV6mzEvvIy0oO\u002BXPVGULaMs186jVLVil0zzF\u002BI4ki\u002BnqjP\u002BGgemrp0Z\u002BHn8T0d0nyrOTky\u002B8x0tNoxE0iZrcSqXz5lAcroCcXkeBcGpyzcnowRTDk9xoDuEmbkE5vRlfB6cRcWzIXibv\u002BNTf5ST0y7SEBa6MGIaOFje2VUnZSgPTFECMZM9YCeLde6cdwvuVLlXrVMFWXGAHqRRaUlDezyEic6tlbFBbW/oS8nHbf0RDZIooDDLipPeTJwozIJJH4EIoG/y1/6Fe/5bj6lFousa0WjoWjoWiLYhGNidWHcXDNhOsVGWFSg0ZCUdDigbIo11Zv73Oq8C\u002BAsr5V2IWWNA0gAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-04-16T17:48:16.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "undraw_profile.svg",
+              "DocumentMoniker": "C:\\Users\\hasanvm\\source\\repos\\PustokFinal\\pustokfinal\\wwwroot\\admin\\img\\undraw_profile.svg",
+              "RelativeDocumentMoniker": "pustokfinal\\wwwroot\\admin\\img\\undraw_profile.svg",
+              "ToolTip": "C:\\Users\\hasanvm\\source\\repos\\PustokFinal\\pustokfinal\\wwwroot\\admin\\img\\undraw_profile.svg",
+              "RelativeToolTip": "pustokfinal\\wwwroot\\admin\\img\\undraw_profile.svg",
+              "ViewState": "AgIAAAsAAAAAAAAAAABRwAAAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAKTSURBVDhPjVNLSFRRGP7unTsz9w75uOaMZlMNpo1aFFJRodRGN7UwatMiKgga3JgVRBSNSA8RooUFLRycCCpc9ITIFi0EW\u002BhCW/gONYUcxplsQL13nKv3dM6ZGV\u002BE9N37c\u002B455/\u002B\u002B/7s/5whYA7/fP5L63BSCIDxvbGxsAiEktZQEE6Brm6K1tXWS5TU0NNQyjsiZKQgCBgBChQ2Q\u002BfswpytgDLmg9zihD9XBNJfhcrlstPoeqlVPRS6uCBDy1broLnN29PkxPeaFFmpC79gOdEu9sB8KQRt\u002Bz/NUVbUGAoGpJIfc5j2gZIuv3fam/sCNGrdjGLGwE23hR\u002BiMeBCKAbXlOTgfr0VW9QfqD4iEZ5BIJNAWDI5yB75X0tXqwrc1JZk90MKVUEq/4UplFc4W5UKwiHjaO4tx90NWiYfT5cQuj4dRITLrZfn9104XtOD3\u002BE4z7/BrqIoKZ4YM37E8XNifA4vdiuCIApPzWY9Wmy9h6UfOpd13t89FstEceyF2PJlAfNHkm6y6xSbxcTASpyuMyFT4NoeI6PV6mzEvvIy0oO\u002BXPVGULaMs186jVLVil0zzF\u002BI4ki\u002BnqjP\u002BGgemrp0Z\u002BHn8T0d0nyrOTky\u002B8x0tNoxE0iZrcSqXz5lAcroCcXkeBcGpyzcnowRTDk9xoDuEmbkE5vRlfB6cRcWzIXibv\u002BNTf5ST0y7SEBa6MGIaOFje2VUnZSgPTFECMZM9YCeLde6cdwvuVLlXrVMFWXGAHqRRaUlDezyEic6tlbFBbW/oS8nHbf0RDZIooDDLipPeTJwozIJJH4EIoG/y1/6Fe/5bj6lFousa0WjoWjoWiLYhGNidWHcXDNhOsVGWFSg0ZCUdDigbIo11Zv73Oq8C\u002BAsr5V2IWWNA0gAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-04-16T17:48:13.007Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\hasanvm\\source\\repos\\PustokFinal\\pustokfinal\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "pustokfinal\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\hasanvm\\source\\repos\\PustokFinal\\pustokfinal\\Properties\\launchSettings.json",
+              "RelativeToolTip": "pustokfinal\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAUwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-16T17:44:38.391Z",
+              "EditorCaption": ""
             }
           ]
         }

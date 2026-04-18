@@ -59,7 +59,7 @@
                                         <ul class="sub-menu four-column">
                                             <li class="cus-col-25">
                                                 <h3 class="menu-title"><a href="javascript:void(0)">Shop Grid </a></h3>
-                                                <ul class="mega-single-block">
+                                                <ul class="mega-single-block">  
                                                     <li><a href="shop-grid.html">Fullwidth</a></li>
                                                     <li><a href="shop-grid-left-sidebar.html">left Sidebar</a></li>
                                                     <li><a href="shop-grid-right-sidebar.html">Right Sidebar</a></li>
@@ -1125,6 +1125,7 @@
     <script src="~/assets/js/plugins.js"></script>
     <script src="~/assets/js/ajax-mail.js"></script>
     <script src="~/assets/js/custom.js"></script>
+    @await RenderSectionAsync("Scripts", required: false)
 </body>
 
 

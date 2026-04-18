@@ -1,9 +1,9 @@
-﻿using System.Net.Mail;
-using MailKit.Net.Smtp;
+﻿using MailKit.Net.Smtp;
 using MailKit.Security;
 using MimeKit;
 using MimeKit.Text;
-
+using System.Net.Mail;
+using SmtpClient = MailKit.Net.Smtp.SmtpClient;
 namespace WebAppPustok.Services
 {
     public class EmailService
@@ -21,15 +21,20 @@ namespace WebAppPustok.Services
         {
             try
             {
+                var host = _configuration["Email:Host"];
+                var port = int.Parse(_configuration["Email:Port"]!);
+                var username = _configuration["Email:Username"];
+                var password = _configuration["Email:Password"];
+
                 var email = new MimeMessage();
-                email.From.Add(MailboxAddress.Parse("hasan@gmail.com"));
+                email.From.Add(MailboxAddress.Parse(username));
                 email.To.Add(MailboxAddress.Parse(toEmail));
                 email.Subject = subject;
                 email.Body = new TextPart(TextFormat.Html) { Text = htmlContent };
 
                 using var smtp = new SmtpClient();
-                await smtp.ConnectAsync("smtp.gmail.com", 587, SecureSocketOptions.StartTls);
-                await smtp.AuthenticateAsync("hasan@gmail.com", "salam1 23323");
+                await smtp.ConnectAsync(host, port, SecureSocketOptions.StartTls);
+                await smtp.AuthenticateAsync(username, password);
                 await smtp.SendAsync(email);
                 await smtp.DisconnectAsync(true);
 
